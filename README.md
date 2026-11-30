@@ -18,11 +18,11 @@ It was at-home-tools' `ownsettings` package until shared packages got repositori
 ## Using it
 
 ```text
-require github.com/romaine-life/ownsettings v0.1.0
+require forgejo.romaine.life/romaine-life/ownsettings v0.1.0
 ```
 
 ```go
-import "github.com/romaine-life/ownsettings"
+import "forgejo.romaine.life/romaine-life/ownsettings"
 
 settings := struct{ Interval int }{Interval: 30}
 err := ownsettings.Read(ownsettings.Local(), "event-logs", &settings)
