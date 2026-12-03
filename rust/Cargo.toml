@@ -1,0 +1,17 @@
+[package]
+name = "ownsettings"
+version = "0.1.0"
+edition = "2024"
+description = "A home program's own settings file, %LOCALAPPDATA%\\<program>\\settings.toml, read over its built-in defaults as the Go package reads it"
+license = "MIT"
+repository = "https://forgejo.romaine.life/romaine-life/ownsettings"
+publish = false
+
+[dependencies]
+serde = "1.0.229"
+# The file's keys in the order it gives them, as the Go decoder applies them.
+toml = { version = "0.9", features = ["preserve_order"] }
+
+[dev-dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+tempfile = "3.27.0"
