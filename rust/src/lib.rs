@@ -1,6 +1,6 @@
 //! A home program's own settings file, `%LOCALAPPDATA%\<program>\settings.toml`: the
 //! top-level TOML settings home-sync's `appSettings` can set on every home PC (AHT-196),
-//! read as the Go package `forgejo.romaine.life/romaine-life/ownsettings` reads them. A
+//! read as the Go package it replaced read them. A
 //! program registered by its release's manifest or run by its Claude plugin is given no
 //! settings as arguments (AHT-231), so each reads its own here, over a built-in default
 //! that is today's value.

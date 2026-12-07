@@ -2,7 +2,7 @@
 name = "ownsettings"
 version = "0.1.0"
 edition = "2024"
-description = "A home program's own settings file, %LOCALAPPDATA%\\<program>\\settings.toml, read over its built-in defaults as the Go package reads it"
+description = "A home program's own settings file, %LOCALAPPDATA%\\<program>\\settings.toml, read over its built-in defaults"
 license = "MIT"
 repository = "https://forgejo.romaine.life/romaine-life/ownsettings"
 publish = false
